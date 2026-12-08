@@ -17,8 +17,11 @@ opt-level = 0
 debug = "full"
 
 [dependencies]
-rmod = { path = "/Users/apangaribuan/ark/repo/gh/rmod" }
-# rmod = { git = "https://github.com/andypangaribuan/rmod", tag = "v1.0.35" }
+# rmod = { path = "/Users/apangaribuan/ark/repo/gh/rmod" }
+rmod = { git = "https://github.com/andypangaribuan/rmod", tag = "v1.0.40" }
 async-nats = "0.38"
 clickhouse = { version = "0.13", features = ["chrono"] }
 futures-util = "0.3"
+
+[lints.clippy]
+result_large_err = "allow"
