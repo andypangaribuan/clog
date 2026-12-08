@@ -129,7 +129,7 @@ function shell {
 function build {
   docker build \
     -f res/Dockerfile \
-    -t ghcr.io/andypangaribuan/clog:3.0.0 \
+    -t ghcr.io/andypangaribuan/clog:3.0.9 \
     .
 }
 
