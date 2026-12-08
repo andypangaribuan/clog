@@ -71,5 +71,7 @@ pub(super) fn db() -> rmod::config::DbConfig {
         acquire_timeout: env::int_opt("DB_ACQUIRE_TIMEOUT"),
         idle_timeout: env::int_opt("DB_IDLE_TIMEOUT"),
         lock_timeout: None,
+        ssl_mode: env::string_opt("DB_SSL_MODE"),
+        ssl_root_cert: env::string_opt("DB_SSL_ROOT_CERT"),
     }
 }
